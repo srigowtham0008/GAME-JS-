@@ -1,0 +1,45 @@
+body {
+      margin: 0;
+      height: 100vh;
+      background-color: aqua; 
+      display: flex;
+      flex-direction: column;   
+      justify-content: flex-end;
+      align-items: center;     
+    }
+    h1 {
+      color: black;
+      margin-bottom: 20px;
+    }
+    .bottom-box {
+      width: 700px;            
+      height: 400px;
+      background-color: black; 
+      margin-bottom: 20px; 
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      position: relative;   
+    }
+    .PlayerY{
+      width: 50px;
+      height: 50px;
+      background-color: white;
+      position: absolute;
+      top: 180px;
+      left: 20px;
+    }
+
+    .arrowX{
+      width: 50px;
+      height: 50px;
+      position: absolute;
+      top: 180px;
+      left: 570px;
+      border-radius: 50%;
+    }
+    .scorevalue{
+      color: black;
+      font-size: 24px;
+      margin-left: 10px;
+    }
